@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EconoMe - Smart Financial Management for Everyone</title>
+    <meta name="description"
+        content="EconoMe adalah aplikasi pengatur keuangan pintar yang membantu Anda mengelola pengeluaran, pemasukan, investasi, dan mencapai tujuan finansial Anda.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="econome-style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="16" cy="16" r="16" fill="url(#gradient1)" />
+                        <path d="M16 8L20 12H18V20H14V12H12L16 8Z" fill="white" />
+                        <path d="M12 20H20V22H12V20Z" fill="white" />
+                        <defs>
+                            <linearGradient id="gradient1" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#1B4F4A" />
+                                <stop offset="100%" stop-color="#2D7A6F" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span class="logo-text">EconoMe</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#features">Fitur</a></li>
+                    <li><a href="#how-it-works">Cara Kerja</a></li>
+                    <li><a href="#eco-goals">Eco Goals</a></li>
+                    <li><a href="#articles">Artikel</a></li>
+                </ul>
+                <div class="nav-actions">
+                    <a href="#" class="nav-download-badge">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+                        </svg>
+                        <span>iOS</span>
+                    </a>
+                    <a href="#" class="nav-download-badge">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M3.609 1.814L13.792 12 3.61 22.186c-.238-.21-.386-.51-.386-.848V2.662c0-.337.148-.637.385-.848zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626c.591.342.591 1.117 0 1.458l-2.807 1.626-2.524-2.524 2.524-2.524zm-3.199-.707L5.864 0.369l10.937 6.333-2.302 2.302z" />
+                        </svg>
+                        <span>Android</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="badge">📱 Aplikasi Mobile Terbaik untuk Keuangan Anda</div>
+                    <h1 class="hero-title">
+                        Raih Kebebasan <br>
+                        <span class="gradient-text">Finansial</span> Anda
+                    </h1>
+                    <p class="hero-description">
+                        Download EconoMe sekarang! Aplikasi mobile terbaik untuk mengelola pengeluaran, pemasukan, dan
+                        investasi dengan mudah.
+                        Tersedia di iOS dan Android.
+                    </p>
+                    <div class="download-badges">
+                        <a href="#" class="download-badge app-store">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+                            </svg>
+                            <div class="badge-text">
+                                <span class="badge-small">Download di</span>
+                                <span class="badge-large">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="download-badge google-play">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.61 22.186c-.238-.21-.386-.51-.386-.848V2.662c0-.337.148-.637.385-.848zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626c.591.342.591 1.117 0 1.458l-2.807 1.626-2.524-2.524 2.524-2.524zm-3.199-.707L5.864 0.369l10.937 6.333-2.302 2.302z" />
+                            </svg>
+                            <div class="badge-text">
+                                <span class="badge-small">Download di</span>
+                                <span class="badge-large">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                    <p class="download-note">✓ Gratis untuk iOS & Android ✓ Rating 4.8/5 ✓ 50K+ Downloads</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <h3>50K+</h3>
+                            <p>Pengguna Aktif</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>4.8/5</h3>
+                            <p>Rating Aplikasi</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>100K+</h3>
+                            <p>Transaksi per Bulan</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-card card-1">
+                        <div class="card-header">
+                            <span class="card-icon">💰</span>
+                            <span class="card-title">Total Balance</span>
+                        </div>
+                        <h2 class="balance">Rp 25.450.000</h2>
+                        <div class="balance-trend positive">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M8 3L8 13M8 3L4 7M8 3L12 7" stroke="#10B981" stroke-width="2"
+                                    stroke-linecap="round" />
+                            </svg>
+                            +12.5% dari bulan lalu
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="mini-chart">
+                            <div class="chart-bar" style="height: 40%"></div>
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 80%"></div>
+                            <div class="chart-bar" style="height: 90%"></div>
+                            <div class="chart-bar" style="height: 70%"></div>
+                            <div class="chart-bar" style="height: 100%"></div>
+                        </div>
+                        <p class="chart-label">Grafik Pengeluaran</p>
+                    </div>
+                    <div class="floating-card card-3">
+                        <div class="investment-icon">📈</div>
+                        <p class="investment-label">Investasi Recommended</p>
+                        <span class="investment-tag">Terpercaya</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-gradient"></div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Fitur Unggulan</span>
+                <h2 class="section-title">Semua yang Anda Butuhkan <br>untuk Mengelola Keuangan</h2>
+                <p class="section-description">
+                    EconoMe menyediakan berbagai fitur canggih untuk membantu Anda mencapai kebebasan finansial
+                </p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path
+                                d="M16 28C22.6274 28 28 22.6274 28 16C28 9.37258 22.6274 4 16 4C9.37258 4 4 9.37258 4 16C4 22.6274 9.37258 28 16 28Z"
+                                stroke="white" stroke-width="2" />
+                            <path d="M16 10V16L20 20" stroke="white" stroke-width="2" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Tracking Real-time</h3>
+                    <p class="feature-description">
+                        Pantau pengeluaran dan pemasukan Anda secara real-time dengan visualisasi yang mudah dipahami
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M4 12H28M4 20H28M8 4V28M24 4V28" stroke="white" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Visualisasi Finance</h3>
+                    <p class="feature-description">
+                        Lihat diagram pengeluaran dan pemasukan dari Januari hingga Desember dalam grafik yang
+                        interaktif
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4L20 12H28L22 18L24 28L16 22L8 28L10 18L4 12H12L16 4Z" stroke="white"
+                                stroke-width="2" stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Rekomendasi Investasi</h3>
+                    <p class="feature-description">
+                        Dapatkan rekomendasi aplikasi investasi terpercaya yang sesuai dengan profil finansial Anda
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 4C10 4 6 8 6 12C6 16 10 20 16 28C22 20 26 16 26 12C26 8 22 4 16 4Z"
+                                stroke="white" stroke-width="2" />
+                            <circle cx="16" cy="12" r="3" stroke="white" stroke-width="2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Eco Goals</h3>
+                    <p class="feature-description">
+                        Tetapkan tujuan finansial dan biarkan kami membuat rencana keuangan yang sesuai untuk Anda
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #2afadf 0%, #4c83ff 100%);">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="6" y="8" width="20" height="16" rx="2" stroke="white" stroke-width="2" />
+                            <path d="M6 12H26M10 16H14M10 20H18" stroke="white" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Budget Allocation</h3>
+                    <p class="feature-description">
+                        Atur keuangan dengan metode 50-30-20: 50% Primary, 30% Secondary, 20% Investment
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M8 6H24V26H8V6Z" stroke="white" stroke-width="2" />
+                            <path d="M12 10H20M12 14H20M12 18H16" stroke="white" stroke-width="2"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Artikel Finansial</h3>
+                    <p class="feature-description">
+                        Dapatkan informasi terkini tentang investasi, inflasi, dan deflasi internasional
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Budget Allocation Section -->
+    <section class="budget-allocation">
+        <div class="container">
+            <div class="allocation-content">
+                <div class="allocation-visual">
+                    <div class="pie-chart">
+                        <div class="pie-segment primary" style="--percentage: 50; --rotation: 0deg; --color: #1B4F4A;">
+                            <span class="segment-label">50%</span>
+                        </div>
+                        <div class="pie-segment secondary"
+                            style="--percentage: 30; --rotation: 180deg; --color: #F687B3;">
+                            <span class="segment-label">30%</span>
+                        </div>
+                        <div class="pie-segment investment"
+                            style="--percentage: 20; --rotation: 288deg; --color: #60A5FA;">
+                            <span class="segment-label">20%</span>
+                        </div>
+                    </div>
+                    <div class="allocation-legend">
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #1B4F4A;"></span>
+                            <span class="legend-text">Primary Needs (50%)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #F687B3;"></span>
+                            <span class="legend-text">Secondary Needs (30%)</span>
+                        </div>
+                        <div class="legend-item">
+                            <span class="legend-color" style="background: #60A5FA;"></span>
+                            <span class="legend-text">Investment (20%)</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="allocation-info">
+                    <span class="section-badge">Smart Budgeting</span>
+                    <h2 class="section-title">Metode 50-30-20 <br>untuk Keuangan Sehat</h2>
+                    <p class="section-description">
+                        Kami membantu Anda mengatur keuangan dengan berbagai metode terbukti, termasuk metode 50-30-20
+                        yang populer.
+                    </p>
+                    <div class="allocation-details">
+                        <div class="detail-item">
+                            <div class="detail-icon">🏠</div>
+                            <div class="detail-content">
+                                <h4>50% Primary Needs</h4>
+                                <p>Kebutuhan pokok seperti makan, tempat tinggal, transportasi, dan tagihan bulanan</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">🎨</div>
+                            <div class="detail-content">
+                                <h4>30% Secondary Needs</h4>
+                                <p>Hiburan, hobi, liburan, dan pengeluaran lifestyle lainnya</p>
+                            </div>
+                        </div>
+                        <div class="detail-item">
+                            <div class="detail-icon">📊</div>
+                            <div class="detail-content">
+                                <h4>20% Investment</h4>
+                                <p>Tabungan darurat, investasi jangka panjang, dan dana pensiun</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-primary">Mulai Budgeting</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eco Goals Section -->
+    <section id="eco-goals" class="eco-goals">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Eco Goals</span>
+                <h2 class="section-title">Wujudkan Impian Finansial Anda</h2>
+                <p class="section-description">
+                    Tetapkan tujuan dan biarkan EconoMe membantu Anda merencanakan langkah demi langkah
+                </p>
+            </div>
+            <div class="goals-grid">
+                <div class="goal-card">
+                    <div class="goal-icon">🏡</div>
+                    <h3>Rumah Impian</h3>
+                    <div class="goal-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 65%"></div>
+                        </div>
+                        <span class="progress-text">65% tercapai</span>
+                    </div>
+                    <div class="goal-amount">
+                        <span class="current">Rp 325.000.000</span>
+                        <span class="target">/ Rp 500.000.000</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">✈️</div>
+                    <h3>Liburan Eropa</h3>
+                    <div class="goal-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 40%"></div>
+                        </div>
+                        <span class="progress-text">40% tercapai</span>
+                    </div>
+                    <div class="goal-amount">
+                        <span class="current">Rp 20.000.000</span>
+                        <span class="target">/ Rp 50.000.000</span>
+                    </div>
+                </div>
+                <div class="goal-card">
+                    <div class="goal-icon">🎓</div>
+                    <h3>Dana Pendidikan</h3>
+                    <div class="goal-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 80%"></div>
+                        </div>
+                        <span class="progress-text">80% tercapai</span>
+                    </div>
+                    <div class="goal-amount">
+                        <span class="current">Rp 80.000.000</span>
+                        <span class="target">/ Rp 100.000.000</span>
+                    </div>
+                </div>
+            </div>
+            <div class="goals-cta">
+                <a href="#" class="btn-primary btn-large download-cta">Download Aplikasi Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Preview Section -->
+    <section class="app-preview">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Preview Aplikasi</span>
+                <h2 class="section-title">Interface yang Intuitif & Modern</h2>
+                <p class="section-description">
+                    Desain yang user-friendly memudahkan Anda mengelola keuangan kapan saja, di mana saja
+                </p>
+            </div>
+            <div class="app-screens">
+                <div class="screen-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-content screen-1">
+                            <h3>📊 Dashboard</h3>
+                            <p>Lihat ringkasan keuangan Anda dalam satu layar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="screen-mockup featured">
+                    <div class="phone-frame">
+                        <div class="phone-content screen-2">
+                            <h3>💰 Transaksi</h3>
+                            <p>Input dan track pengeluaran & pemasukan dengan mudah</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="screen-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-content screen-3">
+                            <h3>📈 Analytics</h3>
+                            <p>Analisis keuangan dengan grafik yang interaktif</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="download-section">
+                <p class="download-text">Siap mencoba? Download sekarang!</p>
+                <div class="download-badges centered">
+                    <a href="#" class="download-badge app-store">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+                        </svg>
+                        <div class="badge-text">
+                            <span class="badge-small">Download di</span>
+                            <span class="badge-large">App Store</span>
+                        </div>
+                    </a>
+                    <a href="#" class="download-badge google-play">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M3.609 1.814L13.792 12 3.61 22.186c-.238-.21-.386-.51-.386-.848V2.662c0-.337.148-.637.385-.848zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626c.591.342.591 1.117 0 1.458l-2.807 1.626-2.524-2.524 2.524-2.524zm-3.199-.707L5.864 0.369l10.937 6.333-2.302 2.302z" />
+                        </svg>
+                        <div class="badge-text">
+                            <span class="badge-small">Download di</span>
+                            <span class="badge-large">Google Play</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Cara Kerja</span>
+                <h2 class="section-title">Mulai dalam 3 Langkah Mudah</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">📱</div>
+                    <h3>Daftar & Setup</h3>
+                    <p>Buat akun dan jawab 2 pertanyaan penting untuk personalisasi sistem kami sesuai tujuan Anda</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">💳</div>
+                    <h3>Input Transaksi</h3>
+                    <p>Input manual nama transaksi dan jumlah pengeluaran/pemasukan Anda untuk tracking keuangan yang
+                        akurat</p>
+                </div>
+                <div class="step-connector"></div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🎯</div>
+                    <h3>Raih Tujuan</h3>
+                    <p>Lihat analisis keuangan, dapatkan rekomendasi, dan capai tujuan finansial Anda</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articles" class="articles">
+        <div class="container">
+            <div class="articles-header">
+                <div>
+                    <span class="section-badge">Artikel Terbaru</span>
+                    <h2 class="section-title">Update Finansial Global</h2>
+                    <p class="section-description">Tetap update dengan berita keuangan internasional terkini</p>
+                </div>
+                <button class="btn-secondary">Lihat Semua Artikel</button>
+            </div>
+            <div class="articles-grid">
+                <div class="article-card featured">
+                    <div class="article-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="article-badge">Featured</div>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category">Investasi</span>
+                            <span class="date">31 Jan 2026</span>
+                        </div>
+                        <h3 class="article-title">Strategi Investasi di Tengah Volatilitas Pasar Global 2026</h3>
+                        <p class="article-excerpt">
+                            Pelajari bagaimana mengatur portofolio investasi Anda di tengah ketidakpastian ekonomi
+                            global...
+                        </p>
+                        <a href="#" class="article-link">Baca Selengkapnya →</a>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="article-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category">Ekonomi</span>
+                            <span class="date">30 Jan 2026</span>
+                        </div>
+                        <h3 class="article-title">Inflasi Global: Dampak dan Solusi untuk Keuangan Pribadi</h3>
+                        <p class="article-excerpt">
+                            Memahami dampak inflasi dan cara melindungi nilai kekayaan Anda...
+                        </p>
+                        <a href="#" class="article-link">Baca Selengkapnya →</a>
+                    </div>
+                </div>
+                <div class="article-card">
+                    <div class="article-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="category">Cryptocurrency</span>
+                            <span class="date">29 Jan 2026</span>
+                        </div>
+                        <h3 class="article-title">Bitcoin dan Altcoin: Peluang Investasi Digital 2026</h3>
+                        <p class="article-excerpt">
+                            Analisis mendalam tentang tren cryptocurrency dan potensi keuntungan...
+                        </p>
+                        <a href="#" class="article-link">Baca Selengkapnya →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Siap Mengubah Masa Depan Finansial Anda?</h2>
+                <p class="cta-description">
+                    Bergabunglah dengan 50.000+ pengguna yang sudah meraih kebebasan finansial dengan EconoMe
+                </p>
+                <div class="cta-actions">
+                    <div class="download-badges centered">
+                        <a href="#" class="download-badge app-store large">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09l.01-.01zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z" />
+                            </svg>
+                            <div class="badge-text">
+                                <span class="badge-small">Download di</span>
+                                <span class="badge-large">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="download-badge google-play large">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="white">
+                                <path
+                                    d="M3.609 1.814L13.792 12 3.610 22.186c-.238-.21-.386-.51-.386-.848V2.662c0-.337.148-.637.385-.848zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.198l2.807 1.626c.591.342.591 1.117 0 1.458l-2.807 1.626-2.524-2.524 2.524-2.524zm-3.199-.707L5.864 0.369l10.937 6.333-2.302 2.302z" />
+                            </svg>
+                            <div class="badge-text">
+                                <span class="badge-small">Download di</span>
+                                <span class="badge-large">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                    <p class="cta-note">✓ Gratis selamanya ✓ Tersedia untuk iOS & Android ✓ Rating 4.8 dari 5 bintang
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="cta-gradient"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="16" cy="16" r="16" fill="url(#gradient2)" />
+                            <path d="M16 8L20 12H18V20H14V12H12L16 8Z" fill="white" />
+                            <path d="M12 20H20V22H12V20Z" fill="white" />
+                            <defs>
+                                <linearGradient id="gradient2" x1="0" y1="0" x2="32" y2="32">
+                                    <stop offset="0%" stop-color="#1B4F4A" />
+                                    <stop offset="100%" stop-color="#2D7A6F" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="logo-text">EconoMe</span>
+                    </div>
+                    <p class="footer-description">
+                        Aplikasi pengatur keuangan pintar yang membantu Anda mencapai kebebasan finansial.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M20 10C20 4.477 15.523 0 10 0S0 4.477 0 10c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V10h2.54V7.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V10h2.773l-.443 2.89h-2.33v6.988C16.343 19.128 20 14.991 20 10z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M6.29 18.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0020 3.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.073 4.073 0 01.8 7.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 010 16.407a11.616 11.616 0 006.29 1.84" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M10 0C4.477 0 0 4.477 0 10c0 4.237 2.636 7.855 6.356 9.312-.088-.791-.167-2.005.035-2.868.181-.78 1.172-4.97 1.172-4.97s-.299-.6-.299-1.486c0-1.39.806-2.428 1.81-2.428.852 0 1.264.64 1.264 1.408 0 .858-.545 2.14-.828 3.33-.236.995.5 1.807 1.48 1.807 1.778 0 3.144-1.874 3.144-4.58 0-2.393-1.72-4.068-4.176-4.068-2.845 0-4.516 2.135-4.516 4.34 0 .859.331 1.781.745 2.281a.3.3 0 01.069.288l-.278 1.133c-.044.183-.145.223-.335.134-1.249-.581-2.03-2.407-2.03-3.874 0-3.154 2.292-6.052 6.608-6.052 3.469 0 6.165 2.473 6.165 5.776 0 3.447-2.173 6.22-5.19 6.22-1.013 0-1.965-.525-2.291-1.148l-.623 2.378c-.226.869-.835 1.958-1.244 2.621.937.29 1.931.446 2.962.446 5.523 0 10-4.477 10-10S15.523 0 10 0z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                                <path
+                                    d="M10 0C7.284 0 7.003.012 5.951.06 4.902.108 4.14.278 3.48.525a4.92 4.92 0 00-1.771 1.153A4.92 4.92 0 00.525 3.48C.278 4.14.108 4.902.06 5.951.012 7.003 0 7.284 0 10s.012 2.997.06 4.049c.048 1.049.218 1.811.465 2.471a4.92 4.92 0 001.153 1.771 4.92 4.92 0 001.771 1.153c.66.247 1.422.417 2.471.465C7.003 19.988 7.284 20 10 20s2.997-.012 4.049-.06c1.049-.048 1.811-.218 2.471-.465a4.92 4.92 0 001.771-1.153 4.92 4.92 0 001.153-1.771c.247-.66.417-1.422.465-2.471.048-1.052.06-1.333.06-4.049s-.012-2.997-.06-4.049c-.048-1.049-.218-1.811-.465-2.471a4.92 4.92 0 00-1.153-1.771A4.92 4.92 0 0016.52.525C15.86.278 15.098.108 14.049.06 12.997.012 12.716 0 10 0zm0 1.802c2.67 0 2.986.01 4.04.058.976.045 1.505.207 1.858.344.466.182.8.398 1.15.748.35.35.566.684.748 1.15.137.353.3.882.344 1.857.048 1.055.058 1.37.058 4.041 0 2.67-.01 2.986-.058 4.04-.045.976-.207 1.505-.344 1.858a3.097 3.097 0 01-.748 1.15c-.35.35-.684.566-1.15.748-.353.137-.882.3-1.857.344-1.054.048-1.37.058-4.041.058-2.67 0-2.987-.01-4.04-.058-.976-.045-1.505-.207-1.858-.344a3.097 3.097 0 01-1.15-.748 3.098 3.098 0 01-.748-1.15c-.137-.353-.3-.882-.344-1.857-.048-1.055-.058-1.37-.058-4.041 0-2.67.01-2.986.058-4.04.045-.976.207-1.505.344-1.858.182-.466.398-.8.748-1.15.35-.35.684-.566 1.15-.748.353-.137.882-.3 1.857-.344 1.055-.048 1.37-.058 4.041-.058zm0 12.532a3.333 3.333 0 110-6.666 3.333 3.333 0 010 6.666zm0-8.468a5.135 5.135 0 100 10.27 5.135 5.135 0 000-10.27zm6.538-.203a1.2 1.2 0 11-2.4 0 1.2 1.2 0 012.4 0z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Produk</h4>
+                        <ul>
+                            <li><a href="#features">Fitur</a></li>
+                            <li><a href="#how-it-works">Cara Kerja</a></li>
+                            <li><a href="#">Download App</a></li>
+                            <li><a href="#">Pricing</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Perusahaan</h4>
+                        <ul>
+                            <li><a href="#">Tentang Kami</a></li>
+                            <li><a href="#">Karir</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="#">Press Kit</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Bantuan</h4>
+                        <ul>
+                            <li><a href="#">FAQ</a></li>
+                            <li><a href="#">Support</a></li>
+                            <li><a href="#">Contact</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 EconoMe. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="econome-script.js"></script>
+</body>
+
+</html>
